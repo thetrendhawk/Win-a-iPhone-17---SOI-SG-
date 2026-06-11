@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Win an iPhone 17 – Limited-Time Sweepstakes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Basic styling -->
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f5f5f7;
+      color: #111111;
+      line-height: 1.5;
+    }
+
+    .page-wrapper {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      padding: 16px 20px;
+      background: #ffffff;
+      border-bottom: 1px solid #e5e5ea;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo-text {
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: 0.04em;
+    }
+
+    .badge-limited {
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #e9f1ff;
+      color: #0052cc;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px 40px;
+    }
+
+    .hero {
+      max-width: 1100px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 18px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.2fr);
+      gap: 32px;
+      padding: 32px;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 24px;
+      }
+    }
+
+    .hero-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 18px;
+    }
+
+    .eyebrow-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .eyebrow {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #666666;
+      font-weight: 600;
+    }
+
+    .timer-pill {
+      font-size: 12px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: #ffe7ea;
+      color: #b00020;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: 32px;
+      line-height: 1.1;
+      margin-top: 4px;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 26px;
+      }
+    }
+
+    .subheadline {
+      font-size: 16px;
+      color: #333333;
+    }
+
+    .highlight {
+      color: #0052cc;
+      font-weight: 700;
+    }
+
+    .bullets {
+      margin-top: 10px;
+    }
+
+    .bullets ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .bullets li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 15px;
+      margin-bottom: 6px;
+      color: #222222;
+    }
+
+    .bullet-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      margin-top: 6px;
+      background: #0052cc;
+      flex-shrink: 0;
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+      font-size: 12px;
+      color: #666666;
+    }
+
+    .trust-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #f2f2f7;
+    }
+
+    .trust-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #34c759;
+    }
+
+    .hero-right {
+      background: linear-gradient(150deg, #0b1020 0%, #111827 40%, #020617 100%);
+      border-radius: 18px;
+      padding: 22px;
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-right::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background:
+        radial-gradient(circle at 10% 20%, rgba(0, 122, 255, 0.25), transparent 60%),
+        radial-gradient(circle at 80% 80%, rgba(52, 199, 89, 0.25), transparent 60%);
+      opacity: 0.9;
+      pointer-events: none;
+    }
+
+    .hero-right-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .phone-tag {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #9ca3af;
+      margin-bottom: 4px;
+    }
+
+    .phone-name {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .form-note {
+      font-size: 13px;
+      margin-bottom: 12px;
+      color: #d1d5db;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 13px;
+    }
+
+    label {
+      font-weight: 600;
+    }
+
+    input[type="text"],
+    input[type="email"] {
+      width: 100%;
+      padding: 10px 11px;
+      border-radius: 8px;
+      border: 1px solid rgba(249, 250, 251, 0.35);
+      background: rgba(15, 23, 42, 0.8);
+      color: #f9fafb;
+      font-size: 14px;
+      outline: none;
+    }
+
+    input[type="text"]::placeholder,
+    input[type="email"]::placeholder {
+      color: #9ca3af;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus {
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.5);
+    }
+
+    .cta-button {
+      margin-top: 6px;
+      border: none;
+      border-radius: 999px;
+      padding: 12px 16px;
+      font-size: 15px;
+      font-weight: 700;
+      text-align: center;
+      cursor: pointer;
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #ffffff;
+      box-shadow: 0 12px 20px rgba(37, 99, 235, 0.45);
+      transition: transform 0.1s ease, box-shadow 0.1s ease, opacity 0.1s ease;
+    }
+
+    .cta-button:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 14px 26px rgba(37, 99, 235, 0.6);
+      opacity: 0.96;
+    }
+
+    .cta-button:active {
+      transform: translateY(0);
+      box-shadow: 0 8px 16px rgba(37, 99, 235, 0.5);
+    }
+
+    .small-print {
+      margin-top: 8px;
+      font-size: 11px;
+      color: #9ca3af;
+    }
+
+    .countdown {
+      font-size: 13px;
+      margin-top: 10px;
+      color: #e5e7eb;
+    }
+
+    .countdown strong {
+      color: #fbbf24;
+    }
+
+    footer {
+      padding: 16px 20px 24px;
+      font-size: 11px;
+      color: #6e6e73;
+      text-align: center;
+    }
+
+    footer a {
+      color: #4b6fff;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s){
+      if(f.fbq)return;
+      n=f.fbq=function(){n.callMethod ?
+        n.callMethod.apply(n,arguments) : n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;
+      n.push=n;
+      n.loaded=!0;
+      n.version='2.0';
+      n.queue=[];
+      t=b.createElement(e);
+      t.async=!0;
+      t.src=v;
+      s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s);
+    }(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '811454641900294', {}, {
+      event_source_url: 'https://winiphone17.thrwds.com'
+    });
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img
+      height="1"
+      width="1"
+      style="display:none"
+      src="https://www.facebook.com/tr?id=811454641900294&ev=PageView&noscript=1"
+      alt=""
+    />
+  </noscript>
+  <!-- End Meta Pixel Code -->
+</head>
+<body>
+  <div class="page-wrapper">
+    <header>
+      <div class="logo-text">WINMORE REWARDS</div>
+      <div class="badge-limited">Limited-Time Sweepstakes</div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-left">
+          <div class="eyebrow-row">
+            <div class="eyebrow">Enter for a Chance to Win</div>
+            <div class="timer-pill">Spots filling fast</div>
+          </div>
+
+          <h1>Snag an iPhone 17<br />Before Anyone Else Gets Theirs</h1>
+
+          <p class="subheadline">
+            Drop your details below for a <span class="highlight">chance to win a brand‑new iPhone 17</span> in this limited-time sweepstakes. No complicated steps. Just enter and stay tuned.
+          </p>
+
+          <div class="bullets">
+            <ul>
+              <li>
+                <span class="bullet-dot"></span>
+                <span>Submit your name and email to lock in your sweepstakes entry for the next iPhone era.</span>
+              </li>
+              <li>
+                <span class="bullet-dot"></span>
+                <span>Stay in the loop with winner announcements, bonus promos, and surprise drops.</span>
+              </li>
+              <li>
+                <span class="bullet-dot"></span>
+                <span>It only takes a few seconds to enter — don’t be the one who sees the winner post and wishes they tried.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="trust-row">
+            <div class="trust-item">
+              <span class="trust-dot"></span>
+              <span>Fast, simple entry</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-dot"></span>
+              <span>Winner notified by email</span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-dot"></span>
+              <span>Limited-time promotion</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-right-inner">
+            <div class="phone-tag">Featured Device</div>
+            <div class="phone-name">iPhone 17 (Latest Generation)</div>
+
+            <p class="form-note">
+              Enter your best email so you don’t miss the winner announcement or any bonus prizes that may be added during the promotion.
+            </p>
+
+            <!-- Signup Form -->
+            <form
+              id="lead-form"
+              action="https://gmail.us22.list-manage.com/subscribe/post?u=2b6b599ff49439c3c3a6a5927&id=b33e3d79ce&f_id=0075c2e1f0"
+              method="post"
+              target="hidden_iframe"
+            >
+              <div class="field-group">
+                <label for="mce-FNAME">First Name</label>
+                <input
+                  type="text"
+                  id="mce-FNAME"
+                  name="FNAME"
+                  placeholder="Enter your first name"
+                  required
+                />
+              </div>
+
+              <div class="field-group">
+                <label for="mce-EMAIL">Best Email</label>
+                <input
+                  type="email"
+                  id="mce-EMAIL"
+                  name="EMAIL"
+                  placeholder="Enter your email address"
+                  required
+                />
+              </div>
+
+              <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups -->
+              <div style="position: absolute; left: -5000px;" aria-hidden="true">
+                <input type="text" name="b_2b6b599ff49439c3c3a6a5927_b33e3d79ce" tabindex="-1" value="">
+              </div>
+
+              <button type="submit" class="cta-button" id="submit-btn">
+                Enter for a Chance to Win
+              </button>
+
+              <p class="small-print">
+                By entering, you agree to receive occasional promotional emails and winner updates. You can opt out at any time.
+              </p>
+            </form>
+
+            <p class="countdown">
+              Entries are open for a <strong>limited time only</strong>. Once this promotion closes, no late entries will be accepted.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      No purchase necessary. Void where prohibited. Odds of winning depend on the number of eligible entries received. Terms and eligibility rules apply and may vary by region. This promotion is not sponsored, endorsed, or administered by, or associated with Apple Inc. or Meta Platforms, Inc.
+    </footer>
+  </div>
+
+  <!-- Hidden iframe for Mailchimp post so we can redirect after submit -->
+  <iframe
+    name="hidden_iframe"
+    id="hidden_iframe"
+    style="display:none;"
+  ></iframe>
+
+  <!-- Form handling & Meta tracking -->
+  <script>
+    (function () {
+      var form = document.getElementById('lead-form');
+      var submitBtn = document.getElementById('submit-btn');
+      var redirectUrl = 'https://27ii7.bemobtrcks.com/click';
+
+      if (!form) return;
+
+      form.addEventListener('submit', function (e) {
+        // Let Mailchimp receive the submission via hidden iframe
+        // then fire events and redirect shortly after.
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Submitting...';
+        }
+
+        try {
+          if (typeof fbq === 'function') {
+            fbq('track', 'Lead', {}, {
+              event_source_url: 'https://winiphone17.thrwds.com'
+            });
+            fbq('track', 'CompleteRegistration', {}, {
+              event_source_url: 'https://winiphone17.thrwds.com'
+            });
+          }
+        } catch (err) {
+          // fail silently
+        }
+
+        // Give Mailchimp a moment to process the submission,
+        // then send the user on to the offer via BeMob.
+        setTimeout(function () {
+          window.location.href = redirectUrl;
+        }, 900);
+      });
+    })();
+  </script>
+</body>
+</html>
